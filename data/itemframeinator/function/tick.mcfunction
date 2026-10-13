@@ -13,7 +13,7 @@ execute as @a[scores={itemframeinator_rotation=0..7}] at @a[scores={itemframeina
 execute as @a[scores={itemframeinator_reset_rotation=1..}] at @a[scores={itemframeinator_reset_rotation=1..}] run function itemframeinator:main
 
 # Makes empty item frames visible
-execute as @e[type=item_frame,nbt={Invisible:1b}] unless items entity @s contents * run function itemframeinator:visible
+execute as @e[type=#itemframeinator:item_frames,nbt={Invisible:1b}] unless items entity @s contents * run function itemframeinator:visible
 
 # Reset trigger
 scoreboard players set @a itemframeinator_reset 0
